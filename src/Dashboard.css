@@ -163,13 +163,13 @@ table tr:hover {
 }
 
 
-@media (max-width: 992px) {
+@media (max-width: 800px) {
   .cards {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 500px) {
   .dashboard {
     flex-direction: column;
   }
@@ -179,7 +179,7 @@ table tr:hover {
   }
 
   .cards {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .header {
